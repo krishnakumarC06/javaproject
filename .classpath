@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="Abstraction/mvit_batch4/src"/>
+	<classpathentry kind="src" path="Access Modifiers/mvit_batch4/src"/>
+	<classpathentry kind="src" path="Exception Handling/mvit_batch4/src"/>
+	<classpathentry kind="src" path="Interface/mvit_batch4/src"/>
+	<classpathentry kind="src" path="Java Basics/Batch_79/src"/>
+	<classpathentry kind="src" path="MultiThreading/mvit_batch4/src"/>
+	<classpathentry kind="src" path="Wrapper Class/mvit_batch4/src"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
